@@ -167,6 +167,6 @@ This is an MVP built in a personal developer environment. Known limitations and 
 - The project was built in a Microsoft Power Platform developer environment and is **not affiliated with or endorsed by Microsoft**.
 - AI tools were used to support learning and documentation. All design decisions, the build and the testing are my own work.
 
-**Author:** Pradhyusha Lakkineni · [LinkedIn](https://www.linkedin.com/in/p-lakkineni-592786289/) · [GitHub link]
+**Author:** Pradhyusha Lakkineni · [LinkedIn](https://www.linkedin.com/in/p-lakkineni-592786289/) · [GitHub link](https://github.com/Lakkineni5499)
 
 
